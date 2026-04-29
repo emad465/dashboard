@@ -1,0 +1,6 @@
+{
+  "name": "dashboard-api-gateway",
+  "version": "2.4.1",
+  "private": true,
+  "description": "Edge-powered API gateway for the admin dashboard frontend."
+}
